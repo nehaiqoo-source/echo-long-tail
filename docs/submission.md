@@ -27,3 +27,5 @@ On December 12, 2026, the supplied Node prediction prototype became the starting
 Echo does not involve betting or financial stakes. The resolver and archive operator remain trusted, and wallet reputation has no Sybil resistance. The initial devnet calls are automated integration checks and are excluded from the leaderboard.
 
 The live public and sealed flows completed on December 12, 2026 at 08:47:49 UTC. Both resolution transactions and their evidence hashes were verified on devnet. `verification/devnet-smoke.json` and `verification/live-resolution.json` contain the receipts. These two calls use a tiny positive target to test integration, and do not establish forecasting skill.
+
+The hosted app now accepts Phantom and Solflare signatures on Devnet. [Browser test receipts](verification/hosted-wallet.json) cover public creation, sealed creation and reveal using injected test adapters. The video shows the earlier unsigned draft.

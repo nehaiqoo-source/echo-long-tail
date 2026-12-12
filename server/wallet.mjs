@@ -5,12 +5,14 @@ export async function resolverWallet() {
   if (mainnet && !process.env.ECHO_MAINNET_RESOLVER_KEYPAIR)
     throw Error("Missing Mainnet resolver");
   const bytes = JSON.parse(
-    await readFile(
-      /*turbopackIgnore: true*/ mainnet
-        ? process.env.ECHO_MAINNET_RESOLVER_KEYPAIR
-        : process.env.ECHO_RESOLVER_KEYPAIR || ".echo/resolver.json",
-      "utf8",
-    ),
+    !mainnet && process.env.ECHO_DEVNET_SIGNER
+      ? process.env.ECHO_DEVNET_SIGNER
+      : await readFile(
+          /*turbopackIgnore: true*/ mainnet
+            ? process.env.ECHO_MAINNET_RESOLVER_KEYPAIR
+            : process.env.ECHO_RESOLVER_KEYPAIR || ".echo/resolver.json",
+          "utf8",
+        ),
   );
   const key = Keypair.fromSecretKey(Uint8Array.from(bytes));
   return {

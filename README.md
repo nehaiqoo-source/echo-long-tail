@@ -16,9 +16,13 @@ The original starter was a dependency-free resolver and commitment prototype. Th
 
 ## Try the demo
 
-Open a labeled record and choose Download full evidence. Look up `8gyhrUXiUNaViLAnKFueDPJn3wKFPJFu1YjreHWLdisS` in Prediction Passport. The two automated calls check registration and resolution with a tiny threshold. The leaderboard excludes them.
+Open a labeled record and choose Download full evidence. Look up `8gyhrUXiUNaViLAnKFueDPJn3wKFPJFu1YjreHWLdisS` in Prediction Passport. The first two automated calls check registration and resolution with a tiny threshold. The leaderboard excludes them.
 
-The hosted demo configuration disables signing. Set `NEXT_PUBLIC_ECHO_DEMO=1` at build and runtime to reproduce it. It serves the two verified archives included here. The full local app supports wallet signing and a persistent worker.
+The hosted app accepts Phantom and Solflare signatures on Devnet. Use free Devnet SOL for rent and fees. The [hosted browser test](docs/verification/hosted-wallet.json) used injected adapters to sign real public, sealed and reveal transactions. The video predates this update.
+
+On Vercel, set ECHO_PROGRAM_ID and configure the server secrets COINGECKO_API_KEY, ECHO_DEVNET_SIGNER (the dedicated Devnet resolver keypair as JSON) and CRON_SECRET. Connect a private Blob store for BLOB_READ_WRITE_TOKEN. Keep NEXT_PUBLIC_ECHO_DEMO unset to enable signing. Never use a deployer key for the resolver.
+
+History requests trigger background checks after the one-hour observation window. A daily cron job also checks up to four eligible records at a time. Results can take longer during quiet periods, backlogs or provider outages. The hosted worker stores evidence, job state and signed X references in private Blob storage.
 
 ## Run the app
 

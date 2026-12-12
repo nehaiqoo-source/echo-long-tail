@@ -1,0 +1,25 @@
+{
+  "network": "devnet",
+  "origin": "https://echo-long-tail.vercel.app",
+  "method": "Playwright with injected wallet adapters and real Devnet signing. No extension approval UI.",
+  "transactions": [
+    {
+      "action": "public",
+      "signature": "4KUPFA2QVBQLKpf9NTeYY6jetv7PNWu6jQxAuvs1iFAnxkA5JnLpv77tDLwABpr7LC65fMwcJYBQCbC6yUARqEpn",
+      "slot": 532318097,
+      "status": "finalized"
+    },
+    {
+      "action": "sealed",
+      "signature": "3WHDF89GM627619tkfFGPgxKXzWrjAzvLhME2NU3vUDa6akPnZNejmhtnmTuhkeXydXCZVPrXmBMGfLHTJg2jw1w",
+      "slot": 532318392,
+      "status": "finalized"
+    },
+    {
+      "action": "reveal",
+      "signature": "7CBFHu8SjcsGuVrADZa5uUFAKHsPCYriKtwPKKWwis3jebpAMZWVP4frcyS94GsoZKDZFxR1dx21zCL4osdnipS",
+      "slot": 532318410,
+      "status": "finalized"
+    }
+  ]
+}

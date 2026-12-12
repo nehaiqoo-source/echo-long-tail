@@ -1,3 +1,4 @@
+import { blobStorage } from "./blob.mjs";
 import { mainnet } from "../lib/cluster.mjs";
 import { mkdir, readFile, writeFile, rename, rm } from "node:fs/promises";
 import { join } from "node:path";
@@ -12,6 +13,7 @@ export function storage(
       throw Error("Invalid storage identifier");
     return id;
   };
+  if (!mainnet && process.env.BLOB_READ_WRITE_TOKEN) return blobStorage(valid);
   return {
     async read(group, id) {
       try {

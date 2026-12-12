@@ -9,7 +9,7 @@ export async function GET(
     return Response.json({ error: "Invalid evidence hash" }, { status: 400 });
   try {
     let evidence = await storage().read("evidence", id);
-    if (!evidence && process.env.NEXT_PUBLIC_ECHO_DEMO === "1") {
+    if (!evidence) {
       const records = [
         (await import("../../../../docs/verification/evidence-public.json"))
           .default,

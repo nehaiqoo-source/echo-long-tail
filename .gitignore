@@ -1,0 +1,16 @@
+node_modules/
+.next/
+target/
+.anchor/
+.env*
+!.env.example
+.echo/
+test-results/
+playwright-report/
+*.log
+
+*.tsbuildinfo
+
+.DS_Store
+*-keypair.json
+*.pem

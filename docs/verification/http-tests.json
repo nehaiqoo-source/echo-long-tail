@@ -1,0 +1,81 @@
+{
+  "kind": "local-http-integration",
+  "origin": "http://localhost:3000",
+  "liveDevnetTransactions": false,
+  "liveDevnetRpcRead": true,
+  "runAt": "2026-12-12T15:10:01.931Z",
+  "checks": [
+    {
+      "name": "RPC rejects mismatched browser origin",
+      "passed": true
+    },
+    {
+      "name": "parser rejects mismatched browser origin",
+      "passed": true
+    },
+    {
+      "name": "RPC method allowlist rejects privileged calls",
+      "passed": true
+    },
+    {
+      "name": "RPC batches are rejected",
+      "passed": true
+    },
+    {
+      "name": "RPC body limit applies before forwarding",
+      "passed": true
+    },
+    {
+      "name": "evidence requires a SHA-256 identifier",
+      "passed": true
+    },
+    {
+      "name": "unavailable evidence is an explicit 404",
+      "passed": true
+    },
+    {
+      "name": "unsupported prose requires clarification",
+      "passed": true
+    },
+    {
+      "name": "supported syntax is labeled honestly",
+      "passed": true
+    },
+    {
+      "name": "allowed RPC is guarded by the devnet network check",
+      "passed": true
+    },
+    {
+      "name": "X reference endpoint rejects cross-origin writes",
+      "passed": true
+    },
+    {
+      "name": "X reference endpoint rejects off-site links",
+      "passed": true
+    },
+    {
+      "name": "X reference endpoint rejects unsigned claims",
+      "passed": true
+    },
+    {
+      "name": "token lookup rejects cross-origin requests",
+      "passed": true
+    },
+    {
+      "name": "token lookup rejects oversized bodies before any provider request",
+      "passed": true
+    },
+    {
+      "name": "token lookup rejects an empty sentence",
+      "passed": true
+    },
+    {
+      "name": "token lookup rejects off-site post URLs",
+      "passed": true
+    },
+    {
+      "name": "security headers are served",
+      "passed": true
+    }
+  ]
+}

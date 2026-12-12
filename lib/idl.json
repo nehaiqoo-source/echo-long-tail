@@ -1,0 +1,480 @@
+{
+  "address": "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b",
+  "metadata": {
+    "name": "echo_registry",
+    "version": "0.2.0",
+    "spec": "0.1.0"
+  },
+  "instructions": [
+    {
+      "name": "create_public",
+      "discriminator": [9, 40, 158, 142, 226, 160, 125, 88],
+      "accounts": [
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [99, 111, 110, 102, 105, 103]
+              }
+            ]
+          }
+        },
+        {
+          "name": "prediction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [112, 114, 101, 100, 105, 99, 116, 105, 111, 110]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "nonce"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "nonce",
+          "type": "u64"
+        },
+        {
+          "name": "terms",
+          "type": {
+            "defined": {
+              "name": "Terms"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_sealed",
+      "discriminator": [126, 205, 98, 64, 173, 101, 14, 156],
+      "accounts": [
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [99, 111, 110, 102, 105, 103]
+              }
+            ]
+          }
+        },
+        {
+          "name": "prediction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [112, 114, 101, 100, 105, 99, 116, 105, 111, 110]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "nonce"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "nonce",
+          "type": "u64"
+        },
+        {
+          "name": "digest",
+          "type": {
+            "array": ["u8", 32]
+          }
+        },
+        {
+          "name": "deadline_ms",
+          "type": "u64"
+        },
+        {
+          "name": "reveal_by_ms",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "expire",
+      "discriminator": [243, 83, 205, 58, 57, 201, 247, 146],
+      "accounts": [
+        {
+          "name": "prediction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [112, 114, 101, 100, 105, 99, 116, 105, 111, 110]
+              },
+              {
+                "kind": "account",
+                "path": "prediction.owner",
+                "account": "Prediction"
+              },
+              {
+                "kind": "account",
+                "path": "prediction.nonce",
+                "account": "Prediction"
+              }
+            ]
+          }
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "initialize",
+      "discriminator": [175, 175, 109, 31, 13, 152, 155, 237],
+      "accounts": [
+        {
+          "name": "authority",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [99, 111, 110, 102, 105, 103]
+              }
+            ]
+          }
+        },
+        {
+          "name": "program",
+          "address": "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b"
+        },
+        {
+          "name": "program_data"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "resolver",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "discriminator": [246, 150, 236, 206, 108, 63, 58, 10],
+      "accounts": [
+        {
+          "name": "resolver",
+          "signer": true,
+          "relations": ["prediction"]
+        },
+        {
+          "name": "prediction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [112, 114, 101, 100, 105, 99, 116, 105, 111, 110]
+              },
+              {
+                "kind": "account",
+                "path": "prediction.owner",
+                "account": "Prediction"
+              },
+              {
+                "kind": "account",
+                "path": "prediction.nonce",
+                "account": "Prediction"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "evidence_hash",
+          "type": {
+            "array": ["u8", 32]
+          }
+        },
+        {
+          "name": "observed_ms",
+          "type": "u64"
+        },
+        {
+          "name": "price_micros",
+          "type": "u64"
+        },
+        {
+          "name": "insufficient",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "reveal",
+      "discriminator": [9, 35, 59, 190, 167, 249, 76, 115],
+      "accounts": [
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": ["prediction"]
+        },
+        {
+          "name": "prediction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [112, 114, 101, 100, 105, 99, 116, 105, 111, 110]
+              },
+              {
+                "kind": "account",
+                "path": "prediction.owner",
+                "account": "Prediction"
+              },
+              {
+                "kind": "account",
+                "path": "prediction.nonce",
+                "account": "Prediction"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "terms",
+          "type": {
+            "defined": {
+              "name": "Terms"
+            }
+          }
+        },
+        {
+          "name": "salt",
+          "type": {
+            "array": ["u8", 32]
+          }
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Config",
+      "discriminator": [155, 12, 170, 224, 30, 250, 204, 130]
+    },
+    {
+      "name": "Prediction",
+      "discriminator": [98, 127, 141, 187, 218, 33, 8, 14]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "InvalidTerms",
+      "msg": "Invalid prediction terms"
+    },
+    {
+      "code": 6001,
+      "name": "Unauthorized",
+      "msg": "Signer is not authorized"
+    },
+    {
+      "code": 6002,
+      "name": "InvalidState",
+      "msg": "Prediction cannot make this state transition"
+    },
+    {
+      "code": 6003,
+      "name": "RevealExpired",
+      "msg": "Reveal window has expired"
+    },
+    {
+      "code": 6004,
+      "name": "CommitmentMismatch",
+      "msg": "Commitment does not match the revealed terms"
+    },
+    {
+      "code": 6005,
+      "name": "TooEarly",
+      "msg": "Observation window is still open"
+    },
+    {
+      "code": 6006,
+      "name": "InvalidEvidence",
+      "msg": "Invalid evidence attestation"
+    }
+  ],
+  "types": [
+    {
+      "name": "Config",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "resolver",
+            "type": "pubkey"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Prediction",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "version",
+            "type": "u8"
+          },
+          {
+            "name": "owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          },
+          {
+            "name": "resolver",
+            "type": "pubkey"
+          },
+          {
+            "name": "commitment",
+            "type": {
+              "array": ["u8", 32]
+            }
+          },
+          {
+            "name": "created_ms",
+            "type": "u64"
+          },
+          {
+            "name": "deadline_ms",
+            "type": "u64"
+          },
+          {
+            "name": "reveal_by_ms",
+            "type": "u64"
+          },
+          {
+            "name": "state",
+            "type": "u8"
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "Terms"
+              }
+            }
+          },
+          {
+            "name": "evidence_hash",
+            "type": {
+              "array": ["u8", 32]
+            }
+          },
+          {
+            "name": "observed_ms",
+            "type": "u64"
+          },
+          {
+            "name": "price_micros",
+            "type": "u64"
+          },
+          {
+            "name": "resolved_ms",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Terms",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "asset",
+            "type": "string"
+          },
+          {
+            "name": "operator",
+            "type": "u8"
+          },
+          {
+            "name": "target_micros",
+            "type": "u64"
+          },
+          {
+            "name": "deadline_ms",
+            "type": "u64"
+          },
+          {
+            "name": "reveal_by_ms",
+            "type": "u64"
+          }
+        ]
+      }
+    }
+  ]
+}

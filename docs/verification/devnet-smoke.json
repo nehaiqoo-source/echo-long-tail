@@ -1,0 +1,52 @@
+{
+  "kind": "live-devnet-smoke",
+  "network": "devnet",
+  "programId": "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b",
+  "owner": "8gyhrUXiUNaViLAnKFueDPJn3wKFPJFu1YjreHWLdisS",
+  "startedAt": "2026-12-12T07:45:39.683Z",
+  "terms": {
+    "asset": "solana",
+    "operator": "gte",
+    "targetMicros": 1,
+    "deadlineMs": 1797061660000,
+    "revealByMs": 1797061660000
+  },
+  "accounts": [
+    {
+      "visibility": "public",
+      "nonce": "2366295866844507181",
+      "id": "ApLwzqw4bLZCe2hfNFX4nSKBp6Z4Lx8kxetrPxN5RnZf",
+      "createSignature": "46MSb2Lxmswa14Ph144nmWUXsrswsW1eutnLKny9RWGgE8cu9BCYidHnpLGKZNyZBZXzQdxHPF5snRP6dfMCYsir",
+      "revealSignature": null,
+      "resolveSignature": "yVKrkkSNzpC8qJ8JQMXdg8odd4J6FndUrHWYXmNPNdgGfoPxosi3QgR3C7C9h7fWdDtn5ycMc9sv4QppDTxobpv",
+      "explorer": "https://explorer.solana.com/address/ApLwzqw4bLZCe2hfNFX4nSKBp6Z4Lx8kxetrPxN5RnZf?cluster=devnet",
+      "verifiedOnChain": true,
+      "result": {
+        "status": "correct",
+        "timestamp": 1797061800000,
+        "priceMicros": 57858670,
+        "evidenceHash": "730ac78f398e8f6ed262a46fe87ff3bc176e7dad4346b3d11bce402b9ab3162d",
+        "signature": "yVKrkkSNzpC8qJ8JQMXdg8odd4J6FndUrHWYXmNPNdgGfoPxosi3QgR3C7C9h7fWdDtn5ycMc9sv4QppDTxobpv"
+      }
+    },
+    {
+      "visibility": "sealed",
+      "nonce": "4508769366040103511",
+      "id": "Fm1CB9kFNq23wjGXYj1ED9evTdK8RmoJj4abRRVE1Ns9",
+      "createSignature": "5hHuxuMT78kVTYXbAyUhsAAvCPbsGu4CF7Vz7GLieonBj9Rxo1MYzVbZrr85jUQGajRsq3Rv6zPXDV8J3j1bhRSW",
+      "revealSignature": "4BfeAiQ5YEw4A41tN8Dq9EcpjtEXR44ZYQEfHMmaKpMy3cSEkoo41daic2zsEgGvWWJ6YB9GzNBqEP7LTTSQanzJ",
+      "resolveSignature": "D59QGbho5EuVsByCyRNsiec6bmEU7ETsbpNQApMGDunmVk4hyy6tC7uDFoRFc6JPhbdiuW9zm3zvi9qQf5n71bD",
+      "explorer": "https://explorer.solana.com/address/Fm1CB9kFNq23wjGXYj1ED9evTdK8RmoJj4abRRVE1Ns9?cluster=devnet",
+      "verifiedOnChain": true,
+      "result": {
+        "status": "correct",
+        "timestamp": 1797061800000,
+        "priceMicros": 57858670,
+        "evidenceHash": "9a52584727d69c1365f8adda80e146a032f0a5e6147f49b5115b1e7fafb42ddd",
+        "signature": "D59QGbho5EuVsByCyRNsiec6bmEU7ETsbpNQApMGDunmVk4hyy6tC7uDFoRFc6JPhbdiuW9zm3zvi9qQf5n71bD"
+      }
+    }
+  ],
+  "completedAt": "2026-12-12T08:47:49.520Z",
+  "phase": "create-reveal-resolve-verified"
+}

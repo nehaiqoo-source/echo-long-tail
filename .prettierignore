@@ -1,0 +1,8 @@
+node_modules
+.next
+.echo
+target
+core.mjs
+core.test.mjs
+docs/verification
+package-lock.json

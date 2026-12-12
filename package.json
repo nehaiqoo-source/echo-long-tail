@@ -1,0 +1,57 @@
+{
+  "name": "echo",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test core.test.mjs tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:contract": "node scripts/contract-test.mjs",
+    "test:live": "node --env-file-if-exists=.env.local scripts/live-check.mjs",
+    "resolve": "node --env-file-if-exists=.env.local scripts/resolve.mjs",
+    "setup:local": "node scripts/setup-local.mjs",
+    "program:prepare": "node scripts/prepare.mjs",
+    "program:build": "node scripts/program-build.mjs",
+    "test:browser": "node scripts/browser-test.mjs",
+    "test:devnet": "node --env-file-if-exists=.env.local scripts/devnet-smoke.mjs --wait",
+    "initialize:devnet": "node scripts/initialize.mjs",
+    "worker": "node --env-file-if-exists=.env.local scripts/worker.mjs",
+    "test:http": "node scripts/http-test.mjs",
+    "format:check": "prettier --check app lib server scripts tests next.config.mjs package.json tsconfig.json README.md docs/*.md",
+    "test:evidence-ui": "node scripts/evidence-ui-test.mjs",
+    "test:token-ui": "node scripts/token-ui-test.mjs",
+    "test:token-live": "node scripts/token-live-test.mjs"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "0.31.1",
+    "@fontsource-variable/sora": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@solana/web3.js": "1.98.4",
+    "bs58": "6.0.0",
+    "buffer": "6.0.3",
+    "entities": "8.0.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@solana/kit": "^8.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "litesvm": "^1.6.4",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "overrides": {
+    "toml": "5.0.1",
+    "uuid": "11.1.1"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "live-coingecko-api-check",
+  "notAnOnChainPrediction": true,
+  "terms": {
+    "asset": "solana",
+    "operator": "gte",
+    "targetMicros": 1,
+    "deadlineMs": 1796972400000,
+    "revealByMs": 1796972400000
+  },
+  "source": {
+    "provider": "CoinGecko",
+    "endpoint": "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart/range",
+    "query": {
+      "vs_currency": "usd",
+      "from": "1796972400",
+      "to": "1796976000",
+      "precision": "full"
+    },
+    "retrievedAt": "2026-12-12T07:34:23.048Z",
+    "httpStatus": 200,
+    "payloadHash": "59de4a19c4e1ae3d8466544a4b970eab8625c3a4072356626caf3f3084f60043",
+    "raw": "{\"prices\":[[1796972400000,57.640518710257865],[1796976000000,56.66435256543194]],\"market_caps\":[[1796972400000,34248889898.894478],[1796976000000,33668869853.19385]],\"total_volumes\":[[1796972400000,2362223409.4922185],[1796976000000,2479045204.688622]]}",
+    "samples": [
+      [
+        1796972400000,
+        57.640518710257865
+      ],
+      [
+        1796976000000,
+        56.66435256543194
+      ]
+    ]
+  },
+  "result": {
+    "status": "correct",
+    "timestamp": 1796972400000,
+    "priceMicros": 57640519
+  }
+}

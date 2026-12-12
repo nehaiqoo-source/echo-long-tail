@@ -1,0 +1,11 @@
+{
+  "kind": "local-validator-initialization",
+  "network": "localnet",
+  "genesis": "GQpNHCkUVP4vJjaNxUAPNJgagVsBga5tvCZ1PMNFVgyD",
+  "programId": "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b",
+  "config": "6P6Nj26RVrhxdSY4GgcmhF55yH39yB2fmvtrsMRoh7gj",
+  "authority": "54VUcsprpEJZapvYKEphuR51Ho47GZU7CjEU9TRF2HNr",
+  "resolver": "8gyhrUXiUNaViLAnKFueDPJn3wKFPJFu1YjreHWLdisS",
+  "signature": "513tZP1F914qqi5uadTrLwmLAzyx46Tt3Xhcaq2JE7shqFzw6qnzUhWjzwWNhbP8L1ioq7rMawnrh98QztmThHd5",
+  "verifiedAt": "2026-12-12T07:49:20.486Z"
+}

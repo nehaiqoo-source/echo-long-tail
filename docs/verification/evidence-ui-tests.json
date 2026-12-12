@@ -1,0 +1,20 @@
+{
+  "kind": "mocked-browser-evidence-regression",
+  "liveDevnet": false,
+  "syntheticFixtures": true,
+  "runAt": "2026-12-12T13:35:55.804Z",
+  "checks": [
+    {
+      "name": "late evidence response cannot replace the selected record",
+      "passed": true
+    },
+    {
+      "name": "mismatched evidence is rejected visibly inside the dialog",
+      "passed": true
+    },
+    {
+      "name": "keyboard Escape closes evidence dialog",
+      "passed": true
+    }
+  ]
+}

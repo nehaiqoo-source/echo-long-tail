@@ -1,0 +1,14 @@
+[toolchain]
+anchor_version = "0.31.3"
+[features]
+resolution = true
+skip-lint = false
+[programs.localnet]
+echo_registry = "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b"
+[programs.devnet]
+echo_registry = "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b"
+[provider]
+cluster = "devnet"
+wallet = ".echo/deployer.json"
+[scripts]
+test = "node scripts/contract-test.mjs"

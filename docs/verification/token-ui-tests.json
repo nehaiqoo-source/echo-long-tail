@@ -1,0 +1,57 @@
+{
+  "kind": "mocked-browser-token-assistance",
+  "runAt": "2026-12-12T13:52:15.746Z",
+  "liveApiCalls": false,
+  "liveTransactions": false,
+  "syntheticTweetText": true,
+  "checks": [
+    {
+      "name": "BTC auto-fills Bitcoin without showing a duplicate-symbol dropdown",
+      "passed": true
+    },
+    {
+      "name": "a unique cashtag automatically fills its actual CoinGecko ID",
+      "passed": true
+    },
+    {
+      "name": "a duplicate symbol requires an explicit token choice",
+      "passed": true
+    },
+    {
+      "name": "multiple token names do not silently choose a prediction asset",
+      "passed": true
+    },
+    {
+      "name": "an unknown token leaves the asset empty",
+      "passed": true
+    },
+    {
+      "name": "mocked public X text drives automatic asset detection without changing the sentence",
+      "passed": true
+    },
+    {
+      "name": "unavailable posts show a paste-text fallback without inventing content",
+      "passed": true
+    },
+    {
+      "name": "a late lookup cannot overwrite a newer sentence",
+      "passed": true
+    },
+    {
+      "name": "turning detection off keeps draft text out of lookup requests",
+      "passed": true
+    },
+    {
+      "name": "structured-term parsing preserves the resolved CoinGecko ID",
+      "passed": true
+    },
+    {
+      "name": "token assistance fits a 390px mobile viewport",
+      "passed": true
+    },
+    {
+      "name": "no browser runtime errors",
+      "passed": true
+    }
+  ]
+}

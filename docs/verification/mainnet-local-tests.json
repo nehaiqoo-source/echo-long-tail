@@ -1,0 +1,235 @@
+{
+  "kind": "local-litesvm-compiled-sbf",
+  "binarySHA256": "07a2a3ed2aca838510fc1977e315865fb3cd127eff4d45f33b00fd0faa85d9c4",
+  "sbpfVersion": 3,
+  "liveDevnet": false,
+  "liveMainnet": false,
+  "commitmentNetwork": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+  "syntheticPrices": true,
+  "clockWarped": true,
+  "programId": "HsA9bS28mjQhADih7JxSQjhYPnJ1zrKcL3L4y1RksNJr",
+  "runAt": "2026-12-12T15:09:26.619Z",
+  "passed": 55,
+  "cases": [
+    {
+      "name": "unauthorized config initialization",
+      "passed": true
+    },
+    {
+      "name": "upgrade authority initializes resolver config",
+      "passed": true
+    },
+    {
+      "name": "config cannot be reinitialized",
+      "passed": true
+    },
+    {
+      "name": "public creation",
+      "passed": true
+    },
+    {
+      "name": "Rust and JavaScript canonical hash agree",
+      "passed": true
+    },
+    {
+      "name": "duplicate nonce creation",
+      "passed": true
+    },
+    {
+      "name": "sealed creation",
+      "passed": true
+    },
+    {
+      "name": "unauthorized reveal",
+      "passed": true
+    },
+    {
+      "name": "missing owner signature rejected by transaction validation",
+      "passed": true
+    },
+    {
+      "name": "wrong salt",
+      "passed": true
+    },
+    {
+      "name": "changed terms",
+      "passed": true
+    },
+    {
+      "name": "owner reveal",
+      "passed": true
+    },
+    {
+      "name": "double reveal",
+      "passed": true
+    },
+    {
+      "name": "copy commitment into new nonce creates only a new sealed account",
+      "passed": true
+    },
+    {
+      "name": "cross-nonce commitment replay cannot reveal",
+      "passed": true
+    },
+    {
+      "name": "second replay fixture creation",
+      "passed": true
+    },
+    {
+      "name": "cross-owner commitment replay",
+      "passed": true
+    },
+    {
+      "name": "programId replay fixture",
+      "passed": true
+    },
+    {
+      "name": "cross-programId replay",
+      "passed": true
+    },
+    {
+      "name": "network replay fixture",
+      "passed": true
+    },
+    {
+      "name": "cross-network replay",
+      "passed": true
+    },
+    {
+      "name": "unauthorized resolver",
+      "passed": true
+    },
+    {
+      "name": "resolution before complete observation window",
+      "passed": true
+    },
+    {
+      "name": "premature sealed expiry",
+      "passed": true
+    },
+    {
+      "name": "sealed boundary fixture creation",
+      "passed": true
+    },
+    {
+      "name": "reveal after cutoff",
+      "passed": true
+    },
+    {
+      "name": "permissionless expiry",
+      "passed": true
+    },
+    {
+      "name": "expired sealed account cannot reveal",
+      "passed": true
+    },
+    {
+      "name": "reveal at exact cutoff",
+      "passed": true
+    },
+    {
+      "name": "sample before deadline",
+      "passed": true
+    },
+    {
+      "name": "sample beyond observation window",
+      "passed": true
+    },
+    {
+      "name": "zero evidence hash",
+      "passed": true
+    },
+    {
+      "name": "deadline equality resolves correct",
+      "passed": true
+    },
+    {
+      "name": "double resolution",
+      "passed": true
+    },
+    {
+      "name": "incorrect outcome recomputed on chain",
+      "passed": true
+    },
+    {
+      "name": "missing data is separate from incorrect",
+      "passed": true
+    },
+    {
+      "name": "past deadline creation",
+      "passed": true
+    },
+    {
+      "name": "resolver pipeline public creation",
+      "passed": true
+    },
+    {
+      "name": "resolver retry fixture creation",
+      "passed": true
+    },
+    {
+      "name": "landed transaction with lost confirmation is idempotent",
+      "passed": true
+    },
+    {
+      "name": "retry reuses archived evidence after failure before broadcast",
+      "passed": true
+    },
+    {
+      "name": "uppercase asset rejected",
+      "passed": true
+    },
+    {
+      "name": "oversized asset rejected",
+      "passed": true
+    },
+    {
+      "name": "zero target rejected",
+      "passed": true
+    },
+    {
+      "name": "unsafe target rejected",
+      "passed": true
+    },
+    {
+      "name": "reveal cutoff after deadline rejected",
+      "passed": true
+    },
+    {
+      "name": "maximum u64 nonce and longest supported asset",
+      "passed": true
+    },
+    {
+      "name": "second lte fixture",
+      "passed": true
+    },
+    {
+      "name": "unrevealed resolution fixture",
+      "passed": true
+    },
+    {
+      "name": "sealed prediction cannot resolve",
+      "passed": true
+    },
+    {
+      "name": "missing data cannot carry a price",
+      "passed": true
+    },
+    {
+      "name": "missing data cannot carry a timestamp",
+      "passed": true
+    },
+    {
+      "name": "unsafe observed price rejected",
+      "passed": true
+    },
+    {
+      "name": "lte equality resolves correct",
+      "passed": true
+    },
+    {
+      "name": "lte above-target price resolves incorrect",
+      "passed": true
+    }
+  ]
+}

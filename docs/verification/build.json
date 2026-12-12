@@ -1,0 +1,9 @@
+{
+  "kind": "local-build",
+  "sbpfVersion": 3,
+  "sha256": "5dfb5bf15a54c0962cc1b5ff4f4dc23030d26a53c76923c5fe0aa5b13b6b824e",
+  "bytes": 275480,
+  "anchorLang": "0.31.3",
+  "platformTools": "1.58",
+  "builtAt": "2026-12-12T07:43:30.026Z"
+}

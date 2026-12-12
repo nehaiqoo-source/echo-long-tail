@@ -1,0 +1,8 @@
+{
+  "kind": "live-devnet-readonly-ui-check",
+  "runAt": "2026-12-12T08:10:29.443Z",
+  "state": "observation-window-open",
+  "verificationWalletLabeled": true,
+  "leaderboardExcludesVerificationWallet": true,
+  "consoleErrors": []
+}

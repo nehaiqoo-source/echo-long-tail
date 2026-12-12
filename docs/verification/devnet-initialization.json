@@ -1,0 +1,11 @@
+{
+  "kind": "live-devnet-initialization",
+  "network": "devnet",
+  "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "programId": "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b",
+  "config": "6P6Nj26RVrhxdSY4GgcmhF55yH39yB2fmvtrsMRoh7gj",
+  "authority": "54VUcsprpEJZapvYKEphuR51Ho47GZU7CjEU9TRF2HNr",
+  "resolver": "8gyhrUXiUNaViLAnKFueDPJn3wKFPJFu1YjreHWLdisS",
+  "signature": "2nyZPggJSNrVrD1tAjqa3UfekRRwfTwpMeZvN3Qh4dZnhb1ziacNXT2prdNYGhfsrroFLUUumXPcYWLWdWH6Aveu",
+  "verifiedAt": "2026-12-12T07:45:25.811Z"
+}

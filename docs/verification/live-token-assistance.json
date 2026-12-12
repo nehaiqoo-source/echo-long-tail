@@ -1,0 +1,23 @@
+{
+  "kind": "live-provider-browser-integration",
+  "runAt": "2026-12-12T10:10:30.439Z",
+  "origin": "http://localhost:3000",
+  "liveCoinGecko": true,
+  "liveX": true,
+  "liveTransactions": false,
+  "postUrl": "https://x.com/jack/status/20",
+  "checks": [
+    {
+      "name": "sentence full name auto-fills ethereum using real CoinGecko catalogue",
+      "passed": true
+    },
+    {
+      "name": "live duplicate BTC symbols require a choice and include bitcoin",
+      "passed": true
+    },
+    {
+      "name": "real X oEmbed text appears and has no invented token match",
+      "passed": true
+    }
+  ]
+}

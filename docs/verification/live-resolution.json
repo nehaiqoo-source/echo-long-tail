@@ -1,0 +1,32 @@
+{
+  "kind": "live-devnet-resolution-and-evidence-verification",
+  "verifiedAt": "2026-12-12T09:08:14.314Z",
+  "results": [
+    {
+      "id": "ApLwzqw4bLZCe2hfNFX4nSKBp6Z4Lx8kxetrPxN5RnZf",
+      "visibility": "public",
+      "result": {
+        "status": "correct",
+        "timestamp": 1797061800000,
+        "priceMicros": 57858670
+      },
+      "evidenceHash": "730ac78f398e8f6ed262a46fe87ff3bc176e7dad4346b3d11bce402b9ab3162d",
+      "resolveSignature": "yVKrkkSNzpC8qJ8JQMXdg8odd4J6FndUrHWYXmNPNdgGfoPxosi3QgR3C7C9h7fWdDtn5ycMc9sv4QppDTxobpv",
+      "matchedOnChain": true,
+      "sourceSamples": 12
+    },
+    {
+      "id": "Fm1CB9kFNq23wjGXYj1ED9evTdK8RmoJj4abRRVE1Ns9",
+      "visibility": "sealed",
+      "result": {
+        "status": "correct",
+        "timestamp": 1797061800000,
+        "priceMicros": 57858670
+      },
+      "evidenceHash": "9a52584727d69c1365f8adda80e146a032f0a5e6147f49b5115b1e7fafb42ddd",
+      "resolveSignature": "D59QGbho5EuVsByCyRNsiec6bmEU7ETsbpNQApMGDunmVk4hyy6tC7uDFoRFc6JPhbdiuW9zm3zvi9qQf5n71bD",
+      "matchedOnChain": true,
+      "sourceSamples": 12
+    }
+  ]
+}

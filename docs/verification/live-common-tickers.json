@@ -1,0 +1,162 @@
+{
+  "kind": "live-provider-browser-regression",
+  "runAt": "2026-12-12T13:36:00.524Z",
+  "origin": "http://localhost:3000",
+  "liveCoinGeckoCatalogue": true,
+  "catalogueCacheAllowed": true,
+  "liveTransactions": false,
+  "checks": [
+    {
+      "name": "$BTC will go up: auto-filled bitcoin, no duplicate-symbol dropdown",
+      "passed": true
+    },
+    {
+      "name": "$ETH will go up: auto-filled ethereum, no duplicate-symbol dropdown",
+      "passed": true
+    },
+    {
+      "name": "$SOL will go up: auto-filled solana, no duplicate-symbol dropdown",
+      "passed": true
+    },
+    {
+      "name": "$BONK will go up: auto-filled bonk, no duplicate-symbol dropdown",
+      "passed": true
+    },
+    {
+      "name": "btc will go up: auto-filled bitcoin, no duplicate-symbol dropdown",
+      "passed": true
+    },
+    {
+      "name": "Ethereum will go up: auto-filled ethereum, no duplicate-symbol dropdown",
+      "passed": true
+    }
+  ],
+  "responses": [
+    {
+      "text": "$BTC will go up",
+      "response": {
+        "asset": "bitcoin",
+        "candidates": [
+          {
+            "id": "bitcoin",
+            "name": "Bitcoin",
+            "symbol": "btc"
+          }
+        ],
+        "total": 1,
+        "matched": [
+          "$BTC"
+        ],
+        "unknown": [],
+        "text": "$BTC will go up",
+        "source": "sentence",
+        "catalogRetrievedAt": "2026-12-12T13:35:57.133Z"
+      }
+    },
+    {
+      "text": "$ETH will go up",
+      "response": {
+        "asset": "ethereum",
+        "candidates": [
+          {
+            "id": "ethereum",
+            "name": "Ethereum",
+            "symbol": "eth"
+          }
+        ],
+        "total": 1,
+        "matched": [
+          "$ETH"
+        ],
+        "unknown": [],
+        "text": "$ETH will go up",
+        "source": "sentence",
+        "catalogRetrievedAt": "2026-12-12T13:35:57.133Z"
+      }
+    },
+    {
+      "text": "$SOL will go up",
+      "response": {
+        "asset": "solana",
+        "candidates": [
+          {
+            "id": "solana",
+            "name": "Solana",
+            "symbol": "sol"
+          }
+        ],
+        "total": 1,
+        "matched": [
+          "$SOL"
+        ],
+        "unknown": [],
+        "text": "$SOL will go up",
+        "source": "sentence",
+        "catalogRetrievedAt": "2026-12-12T13:35:57.133Z"
+      }
+    },
+    {
+      "text": "$BONK will go up",
+      "response": {
+        "asset": "bonk",
+        "candidates": [
+          {
+            "id": "bonk",
+            "name": "Bonk",
+            "symbol": "bonk"
+          }
+        ],
+        "total": 1,
+        "matched": [
+          "$BONK"
+        ],
+        "unknown": [],
+        "text": "$BONK will go up",
+        "source": "sentence",
+        "catalogRetrievedAt": "2026-12-12T13:35:57.133Z"
+      }
+    },
+    {
+      "text": "btc will go up",
+      "response": {
+        "asset": "bitcoin",
+        "candidates": [
+          {
+            "id": "bitcoin",
+            "name": "Bitcoin",
+            "symbol": "btc"
+          }
+        ],
+        "total": 1,
+        "matched": [
+          "btc"
+        ],
+        "unknown": [],
+        "text": "btc will go up",
+        "source": "sentence",
+        "catalogRetrievedAt": "2026-12-12T13:35:57.133Z"
+      }
+    },
+    {
+      "text": "Ethereum will go up",
+      "response": {
+        "asset": "ethereum",
+        "candidates": [
+          {
+            "id": "ethereum",
+            "name": "Ethereum",
+            "symbol": "eth"
+          }
+        ],
+        "total": 1,
+        "matched": [
+          "ethereum"
+        ],
+        "unknown": [],
+        "text": "Ethereum will go up",
+        "source": "sentence",
+        "catalogRetrievedAt": "2026-12-12T13:35:57.133Z"
+      }
+    }
+  ]
+}

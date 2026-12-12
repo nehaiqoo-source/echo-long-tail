@@ -1,0 +1,9 @@
+{
+  "kind": "live-devnet-resolved-ui-check",
+  "verifiedAt": "2026-12-12T09:08:40.111Z",
+  "correctPredictionsVisible": 2,
+  "evidenceDownloadAvailable": true,
+  "passportResolvedCalls": 2,
+  "verificationWalletExcludedFromLeaderboard": true,
+  "consoleErrors": []
+}

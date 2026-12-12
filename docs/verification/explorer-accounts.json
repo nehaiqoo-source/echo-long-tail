@@ -1,0 +1,20 @@
+{
+  "kind": "live-explorer-rendered-account-check",
+  "checkedAt": "2026-12-12T07:58:43.010Z",
+  "checks": [
+    {
+      "url": "https://explorer.solana.com/address/ApLwzqw4bLZCe2hfNFX4nSKBp6Z4Lx8kxetrPxN5RnZf?cluster=devnet",
+      "httpStatus": 200,
+      "addressVisible": true,
+      "ownerVisible": true,
+      "networkDevnet": true
+    },
+    {
+      "url": "https://explorer.solana.com/address/Fm1CB9kFNq23wjGXYj1ED9evTdK8RmoJj4abRRVE1Ns9?cluster=devnet",
+      "httpStatus": 200,
+      "addressVisible": true,
+      "ownerVisible": true,
+      "networkDevnet": true
+    }
+  ]
+}

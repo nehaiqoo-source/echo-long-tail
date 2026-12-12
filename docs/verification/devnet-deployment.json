@@ -1,0 +1,14 @@
+{
+  "kind": "live-devnet-deployment-verification",
+  "programId": "J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b",
+  "programData": "Ch1Fvf5iyq6Yzaxcak3VbrJGtxHaPjZ3ycP2SuRkY8X5",
+  "signature": "GjJcfaE3APdQcbJkVRATsSn8Ep9d6U8PNQiJDK4Xe4S8YkvaDFC1Kddtg1BT9xLyqR9YvxKz7AZZpiF6Nz4Raqo",
+  "transactionVersion": 1,
+  "executable": true,
+  "sha256": "5dfb5bf15a54c0962cc1b5ff4f4dc23030d26a53c76923c5fe0aa5b13b6b824e",
+  "binaryBytes": 275480,
+  "sbpfVersion": 3,
+  "deployedBytesMatch": true,
+  "verifiedAt": "2026-12-12T07:46:00.439Z",
+  "explorer": "https://explorer.solana.com/address/J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b?cluster=devnet"
+}

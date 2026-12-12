@@ -1,0 +1,8 @@
+{
+  "kind": "live-explorer-browser-check",
+  "url": "https://explorer.solana.com/address/J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b?cluster=devnet",
+  "httpStatus": 200,
+  "title": "Transaction History | J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b | Solana",
+  "observedText": "Search\n/\nDevnet\nCONNECTED\nFeature Gates\nMCP\nInspector\nPROGRAM ACCOUNT\nProgram Account\nProgram Account\nRefresh\nRaw\nDownload\nAddress\nJ3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b\nBalance (SOL)\n◎0.0004223\nExecutable\nYes\nExecutable Data\nCh1Fvf5iyq6Yzaxcak3VbrJGtxHaPjZ3ycP2SuRkY8X5\nUpgradeable\nYes\nVerified Build\nProgram Not Verified\nSecurity.txt\nProgram has no security.txt\nLast Deployed Slot\n532,191,981\nUpgrade Authority\n54VUc…F2HNr\nHistory\nSecurity\nVerified Build\nTokens\nDomains\nProgram IDL\nTransaction History\nFilters\nRefresh\nTRANSACTION SIGNATURE\nTIME\nBLOCK\nSIZE (BYTES)\n4BfeA…QanzJ\nSuccess\nDec 12, 2026 at 07:45:42 UTC\n12 minutes ago\n532,192,324\n5hHux…bhRSW\nSuccess\nDec 12, 2026 at 07:45:41 UTC\n12 minutes ago\n532,192,320\n46MSb…CYsir\nSuccess\nDec 12, 2026 at 07:45:40 UTC\n12 minutes ago\n532,192,314\n2nyZP…6Aveu\nSuccess\nDec 12, 2026 at 07:45:24 UTC\n12 minutes ago\n532,192,248\nGjJcf…4Raqo\nSuccess\nDec 12, 2026 at 07:44:19 UTC\n13 minutes ago\n532,191,981\nLoad More\nSOLANA EXPLORER\nTerms of Services",
+  "verifiedAt": "2026-12-12T07:57:22.356Z"
+}

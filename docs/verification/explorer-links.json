@@ -1,0 +1,22 @@
+{
+  "kind": "live-explorer-http-check",
+  "checkedAt": "2026-12-12T07:55:49.165Z",
+  "renderedAccountViewVerified": false,
+  "checks": [
+    {
+      "url": "https://explorer.solana.com/address/J3m2HXSZyESmeSvDUkBLtEuxE6yG8ZBMZbqCRxkK9U8b?cluster=devnet",
+      "httpStatus": 429,
+      "accessible": false
+    },
+    {
+      "url": "https://explorer.solana.com/address/ApLwzqw4bLZCe2hfNFX4nSKBp6Z4Lx8kxetrPxN5RnZf?cluster=devnet",
+      "httpStatus": 429,
+      "accessible": false
+    },
+    {
+      "url": "https://explorer.solana.com/address/Fm1CB9kFNq23wjGXYj1ED9evTdK8RmoJj4abRRVE1Ns9?cluster=devnet",
+      "httpStatus": 429,
+      "accessible": false
+    }
+  ]
+}

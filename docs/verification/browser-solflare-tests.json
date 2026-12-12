@@ -1,0 +1,60 @@
+{
+  "kind": "local-validator-browser-integration",
+  "binarySHA256": "5dfb5bf15a54c0962cc1b5ff4f4dc23030d26a53c76923c5fe0aa5b13b6b824e",
+  "sbpfVersion": 3,
+  "liveDevnet": false,
+  "testWallet": true,
+  "injectedInterface": "solflare",
+  "realExtension": false,
+  "syntheticTweetUrl": true,
+  "injectedIndexFailure": true,
+  "signingKeyKeptInNode": true,
+  "runAt": "2026-12-12T13:44:50.315Z",
+  "wallet": "9k5tbQ9ZXx1YyTJD9g55QKLHUPU63E4HQiYR8QGGe9yJ",
+  "checks": [
+    {
+      "name": "injected test wallet connects (local validator only)",
+      "passed": true
+    },
+    {
+      "name": "wallet-signed public prediction is confirmed on local validator",
+      "passed": true
+    },
+    {
+      "name": "synthetic X link is bound to creation and persisted through the real local-validator API",
+      "passed": true
+    },
+    {
+      "name": "sealed creation saves encrypted backup before signing",
+      "passed": true
+    },
+    {
+      "name": "injected index failure retries the saved proof without creating a duplicate prediction",
+      "passed": true
+    },
+    {
+      "name": "sealed prediction keeps its explicitly public X link while terms stay sealed",
+      "passed": true
+    },
+    {
+      "name": "backup import, decryption and wallet-signed reveal are confirmed",
+      "passed": true
+    },
+    {
+      "name": "leaderboard shows real local accounts",
+      "passed": true
+    },
+    {
+      "name": "passport shows actual connected wallet history",
+      "passed": true
+    },
+    {
+      "name": "mobile layout fits a 390px viewport",
+      "passed": true
+    },
+    {
+      "name": "no browser runtime errors",
+      "passed": true
+    }
+  ]
+}

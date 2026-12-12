@@ -1,6 +1,6 @@
 # Echo
 
-[Open the Devnet demo](https://echo-long-tail.vercel.app) · [Watch the 74-second walkthrough](https://raw.githubusercontent.com/nehaiqoo-source/echo-long-tail/main/docs/echo-demo.mp4) · [Source](https://github.com/nehaiqoo-source/echo-long-tail)
+[Open the Devnet demo](https://echo-long-tail.vercel.app) · [Watch the English demo (1m 53s)](https://raw.githubusercontent.com/nehaiqoo-source/echo-long-tail/main/docs/echo-demo.mp4) · [Source](https://github.com/nehaiqoo-source/echo-long-tail)
 
 Built solo by [@anki_anc](https://x.com/anki_anc) for Analytics, Data & Media.
 

@@ -1,0 +1,146 @@
+1
+00:00:00,350 --> 00:00:04,138
+When someone shares a winning crypto
+prediction, what happened to all
+
+2
+00:00:04,138 --> 00:00:07,927
+their other calls? Echo lets you check the
+record for yourself.
+
+3
+00:00:08,348 --> 00:00:11,612
+This is the live Echo demo on Solana
+Devnet.
+
+4
+00:00:11,612 --> 00:00:13,788
+Let’s start with a Bitcoin prediction.
+
+5
+00:00:14,209 --> 00:00:17,954
+I’ll type a target of a hundred and twenty
+thousand dollars,
+
+6
+00:00:17,954 --> 00:00:21,017
+with an exact deadline in December, twenty
+twenty seven.
+
+7
+00:00:22,009 --> 00:00:25,675
+Echo recognizes Bitcoin and fills in its
+CoinGecko ID.
+
+8
+00:00:25,675 --> 00:00:29,340
+You can also attach the original post from
+X.
+
+9
+00:00:29,762 --> 00:00:33,189
+Here are the exact terms. Bitcoin has to
+be at or
+
+10
+00:00:33,189 --> 00:00:36,616
+above the target at the deadline. This is
+an unsigned draft.
+
+11
+00:00:37,038 --> 00:00:40,329
+In the full app, you sign with a Solana
+wallet.
+
+12
+00:00:40,329 --> 00:00:44,278
+To keep your call private, choose Sealed
+and save the encrypted backup.
+
+13
+00:00:44,699 --> 00:00:46,929
+You have to reveal before the cutoff.
+
+14
+00:00:46,929 --> 00:00:50,115
+If you don’t, the missed reveal stays on
+your record.
+
+15
+00:00:50,536 --> 00:00:54,115
+Now let’s inspect a real Devnet record.
+Both of these
+
+16
+00:00:54,115 --> 00:00:57,693
+calls used a deliberately tiny target to
+test the system.
+
+17
+00:00:58,115 --> 00:01:01,896
+Here’s the wallet that signed the
+prediction. The registry
+
+18
+00:01:01,896 --> 00:01:06,097
+link opens Solana Explorer, where anyone
+can inspect the account.
+
+19
+00:01:08,899 --> 00:01:12,640
+Echo uses the first available CoinGecko
+price in the hour
+
+20
+00:01:12,640 --> 00:01:16,381
+starting at the deadline. An earlier price
+spike doesn’t count.
+
+21
+00:01:16,801 --> 00:01:20,387
+A trusted resolver signs the result. You
+can download the
+
+22
+00:01:20,387 --> 00:01:24,331
+original response and check its hash
+against the record on Solana.
+
+23
+00:01:24,754 --> 00:01:27,615
+Let’s look up that same wallet in
+Prediction Passport.
+
+24
+00:01:27,615 --> 00:01:31,111
+You can do this without connecting a
+wallet of your own.
+
+25
+00:01:31,532 --> 00:01:35,289
+Here are both test calls. Missing price
+data and missed
+
+26
+00:01:35,289 --> 00:01:39,421
+reveals are counted separately, so you can
+see what went unresolved.
+
+27
+00:01:39,841 --> 00:01:42,276
+The leaderboard excludes our test wallet.
+
+28
+00:01:42,276 --> 00:01:45,929
+That’s why there are no ranked forecasters
+here yet.
+
+29
+00:01:46,351 --> 00:01:49,244
+That’s Echo. Next time you see a bold
+prediction,
+
+30
+00:01:49,244 --> 00:01:52,136
+you can ask to see the whole track record.
+

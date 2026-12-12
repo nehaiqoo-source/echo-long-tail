@@ -1,7 +1,7 @@
 # Echo walkthrough
 
-[Download the captioned recording](echo-demo.mp4) or [open the hosted demo](https://echo-long-tail.vercel.app).
+[Download the English walkthrough](echo-demo.mp4), [get the captions](echo-demo.srt) or [open the hosted demo](https://echo-long-tail.vercel.app).
 
-The recording uses the working demo build and real Devnet accounts. The BTC draft is unsigned. The two Solana price calls are automated checks with a tiny threshold. Their outcomes do not establish forecasting skill.
+The recording uses the live Vercel app and real Devnet accounts. The BTC draft is unsigned. The two Solana price calls are automated checks with a tiny threshold. Their outcomes do not establish forecasting skill.
 
 The video shows how a reader checks a signed call against CoinGecko evidence, looks up the verification wallet in Prediction Passport and sees why it does not appear in rankings. The full signing flow runs in the local app.

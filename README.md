@@ -1,6 +1,6 @@
 # Echo
 
-[Open the Devnet demo](https://echo-long-tail.vercel.app) · [Watch the English demo (1m 53s)](https://raw.githubusercontent.com/nehaiqoo-source/echo-long-tail/main/docs/echo-demo.mp4) · [Source](https://github.com/nehaiqoo-source/echo-long-tail)
+[Open the Devnet demo](https://echo-long-tail.vercel.app) · [Watch the English demo (1m 53s)](https://youtu.be/Z7GwXdlbx9A) · [Source](https://github.com/nehaiqoo-source/echo-long-tail)
 
 Built solo by [@anki_anc](https://x.com/anki_anc) for [Long Tail, Analytics, Data & Media](https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/).
 

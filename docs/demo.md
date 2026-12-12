@@ -1,6 +1,6 @@
 # Echo walkthrough
 
-[Download the English walkthrough](echo-demo.mp4), [get the captions](echo-demo.srt) or [open the hosted demo](https://echo-long-tail.vercel.app).
+[Watch on YouTube](https://youtu.be/Z7GwXdlbx9A), [download the English walkthrough](echo-demo.mp4), [get the captions](echo-demo.srt) or [open the hosted demo](https://echo-long-tail.vercel.app).
 
 The recording uses the live Vercel app and real Devnet accounts. The BTC draft is unsigned. The two Solana price calls are automated checks with a tiny threshold. Their outcomes do not establish forecasting skill.
 
